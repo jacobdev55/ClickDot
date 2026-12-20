@@ -1,27 +1,12 @@
-{
-  "geode": "6.0.0",
-  "gd": {
-    "android": "2.2091"
-  },
-  "id": "wyd_j4cob.clickdot",
-  "name": "ClickDot",
-  "version": "1.0.0",
-  "developer": "wyd_j4cob",
-  "description": "A simple on-screen click indicator for Geometry Dash Android.",
-  "repository": "https://github.com/",
-  "tags": ["utility"],
-  "settings": {
-    "enabled": {
-      "name": "Enable indicator",
-      "description": "Show or hide the input indicator during gameplay.",
-      "type": "bool",
-      "default": true
-    },
-    "color": {
-      "name": "Indicator color",
-      "description": "Enter yellow, blue, red, or white.",
-      "type": "string",
-      "default": "yellow"
+
+"size": {
+    "name": "Viewer Size",
+    "description": "Change the size of the portrait input viewer.",
+    "type": "int",
+    "default": 100,
+    "min": 60,
+    "max": 160,
+    "control": {
+        "slider": true
     }
-  }
 }
