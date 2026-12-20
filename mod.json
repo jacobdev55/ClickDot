@@ -1,12 +1,41 @@
 
-"size": {
-    "name": "Viewer Size",
-    "description": "Change the size of the portrait input viewer.",
-    "type": "int",
-    "default": 100,
-    "min": 60,
-    "max": 160,
-    "control": {
-        "slider": true
+{
+    "geode": "6.0.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "wyd_j4cob.clickdot",
+    "name": "ClickDot",
+    "version": "1.0.0",
+    "developer": "wyd_j4cob",
+    "description": "A customizable portrait Geometry Dash input viewer.",
+    "repository": "https://github.com/jacobdev55/ClickDot",
+    "tags": [
+        "utility"
+    ],
+    "settings": {
+        "enabled": {
+            "name": "Enable viewer",
+            "description": "Show or hide the input viewer.",
+            "type": "bool",
+            "default": true
+        },
+        "color": {
+            "name": "Viewer Color",
+            "description": "Choose yellow, blue, red, or white.",
+            "type": "string",
+            "default": "yellow"
+        },
+        "size": {
+            "name": "Viewer Size",
+            "description": "Change the size of the portrait input viewer.",
+            "type": "int",
+            "default": 100,
+            "min": 60,
+            "max": 160,
+            "control": {
+                "slider": true
+            }
+        }
     }
 }
